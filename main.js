@@ -58,7 +58,7 @@ if (form) {
     } catch (err) {
       btnText.textContent = 'Send Message';
       btn.disabled = false;
-      alert('There was an issue sending your message. Please email us directly at info@terrafortisholdings.com');
+      alert('There was an issue sending your message. Please email us directly at info@terrafortiscapital.com');
     }
   });
 }
